@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "lib": ["DOM", "ES2022"],
+    "moduleResolution": "node",
+    "module": "commonjs",
+    "target": "ES2022"
+  },
+  "include": ["*.ts"]
+}

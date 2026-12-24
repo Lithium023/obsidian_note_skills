@@ -1,0 +1,9 @@
+{
+  "id": "concept-glossary-helper",
+  "name": "概念词典助手",
+  "version": "0.5.1",
+  "minAppVersion": "1.12.3",
+  "description": "点一下陌生词，复制问题去问 AI。把回答存进词典，也可以直接连到已有笔记。",
+  "author": "Lithium023",
+  "isDesktopOnly": true
+}
